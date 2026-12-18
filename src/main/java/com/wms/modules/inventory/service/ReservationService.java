@@ -33,7 +33,7 @@ public class ReservationService {
     BigDecimal available = stock.subtract(reserved);
 
     if (available.compareTo(qty) < 0) {
-      throw new RuntimeException("Stock isnt Available");
+      throw new RuntimeException("Stock isn't Available");
     }
 
     StockReservation r = new StockReservation();
